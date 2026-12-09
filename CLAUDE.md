@@ -303,12 +303,12 @@ Pas de `data-step` : le contenu est dans `<section class="lesson-page prose">`,
 suivi du bouton « Marquer comme terminée » et d'un seul bouton vers la suite.
 `lesson.js` et `course-toc.js` gèrent ce cas (aucune étape listée).
 
-- **8.1 Le cas pratique** : nouveau besoin « le matériel de l'agence », **sans
-  pas-à-pas** (brief d'Emma en 8 demandes, inventaire de 5 objets, règles du
-  jeu, coup de pouce repliable `details.hint`, grille de vérification, test du
-  nouveau venu).
-- **8.2 Le corrigé** : une solution expliquée choix par choix, avec les autres
-  solutions acceptables, et 8 emplacements de captures `m08-corrige-*`.
+- **8.1 Le cas pratique** : le suivi du « matériel de l'agence », **donnée
+  entièrement guidée** en 8 parties (tous les noms, types, données, vues et
+  réglages imposés ; on dit quoi construire, pas comment), coup de pouce
+  repliable `details.hint`, grille de vérification, test du nouveau venu.
+- **8.2 Le corrigé** : un seul corrigé, dans l'ordre des 8 parties, avec la
+  raison de chaque choix et les 8 captures `m08-corrige-*`.
 - **9.1 Questionnaire final** : 15 questions sur les modules 1 à 7, corrigées
   **toutes à la fin** (`final-quiz.js` : questions sans réponse signalées,
   score sur 15, leçon à revoir sous chaque question), puis la fiche mémo des
@@ -325,11 +325,9 @@ suivi du bouton « Marquer comme terminée » et d'un seul bouton vers la suite.
   texte (libellés, emplacement des boutons).
 - Tant qu'une capture manque, l'emplacement `.screenshot__placeholder` décrit
   la capture attendue et son nom de fichier.
-- **État** : modules 1 à 7 complets ; il reste les 8 captures du corrigé du
-  module 8 (`m08-corrige-barre-laterale`, `-base`, `-fiche-objet`,
-  `-prets-en-cours`, `-mes-emprunts`, `-procedure`, `-accueil`, `-partage`).
-  Les captures du module 7 montrent des adresses e-mail réelles (à flouter si
-  le site devient public).
+- **État** : toutes les captures des modules 1 à 8 sont intégrées.
+  Les captures du module 7 et `m08-corrige-partage.png` montrent des adresses
+  e-mail réelles (à flouter si le site devient public).
 
 ## Règles impératives
 
@@ -378,6 +376,20 @@ corrections, astuces ou encadrés sans accord.
 ---
 
 ## Notes de migration
+
+### v14 — cas pratique du module 8 entièrement guidé (déc. 2026)
+
+- **8.1** : la donnée fixe tous les choix (emplacement de « Matériel », six
+  propriétés avec types et options, cinq objets avec dates relatives à
+  aujourd'hui, numéros de série et accessoires, trois vues avec filtres et tri,
+  texte de la procédure, vue liée « Retours cette semaine » en 4 gestes,
+  partage de la base seule en « Lecture seule »). Huit parties, grille de
+  vérification alignée. Un encadré dit que d'autres organisations seraient
+  justes dans la vraie vie. **[décision de l'utilisatrice]**
+- **8.2** : un seul corrigé, dans le même ordre, avec la raison de chaque choix
+  et les 8 captures `images/captures/m08-corrige-*.png` de l'utilisatrice.
+- `.lecture > h3` (au lieu de `.lecture h3`) pour ne pas toucher les titres
+  des encadrés d'exercice.
 
 ### v13 — sections Comprendre en « lecture facile » (nov. 2026)
 

@@ -51,83 +51,170 @@
       <p class="meta" data-lesson-meta><a href="../mon-parcours.html#m8">Cas pratique Studio Nova</a></p>
       <h1>Le cas pratique</h1>
 
-      <section class="lesson-page prose">
-        <p>Place à l'exercice final. Cette fois, <strong>pas de pas-à-pas</strong> : tu reçois un besoin, comme au travail, et c'est à toi de décider comment y répondre dans Notion. Tout ce qu'il faut a été vu aux modules 2 à 7.</p>
-        <p>La situation : Studio Nova prête du matériel à son équipe (ordinateurs, appareil photo, tablette, micro). Aujourd'hui, le suivi tient dans un vieux fichier Excel et quelques post-it. Résultat : personne ne sait qui a l'appareil photo, ni quand il revient. Emma te confie le problème.</p>
+      <section class="lesson-page prose lecture">
+        <div class="essentiel">
+          <p class="essentiel__label">À retenir</p>
+          <p>Tu construis le suivi du matériel de Studio Nova <strong>en suivant la donnée ci-dessous</strong>. Les noms, les types et les réglages sont imposés : ton résultat sera identique au corrigé.</p>
+        </div>
+
+        <p>Place à l'exercice final. Il n'y a pas de pas-à-pas : la donnée te dit <b>quoi</b> construire, à toi de retrouver <b>comment</b> le faire. Tout a été vu aux modules 2 à 7.</p>
+
+        <h3>La situation</h3>
+        <p>Studio Nova prête du matériel à son équipe : des ordinateurs, un appareil photo, une tablette graphique et un micro. Aujourd'hui, le suivi tient dans un vieux fichier Excel et quelques post-it.</p>
+        <p>Résultat : personne ne sait qui a l'appareil photo, ni quand il revient. Emma te confie le problème.</p>
 
         <div class="notion-page" role="group" aria-label="Simulation d'une page Notion : Brief - Le matériel de l'agence">
           <div class="notion-page__bar">Studio Nova / Notes &amp; réunions / <strong>Brief - Le matériel de l'agence</strong><span class="notion-page__tag">Simulation</span></div>
           <div class="notion-page__body">
             <p class="np-h1">Brief - Le matériel de l'agence</p>
-            <p class="np-text">Salut ! J'ai besoin que tu organises le suivi de notre matériel dans Notion :</p>
-            <p class="np-text">1. Un seul endroit pour tout le matériel de l'agence, bien rangé avec le reste de l'espace.</p>
-            <p class="np-text">2. Pour chaque objet : son type, son état (disponible, prêté ou en réparation), qui l'a emprunté, depuis quand, et la date de retour prévue.</p>
-            <p class="np-text">3. Sur la fiche de chaque objet, son numéro de série et les accessoires fournis.</p>
-            <p class="np-text">4. Je veux voir d'un coup d'œil ce qui est prêté en ce moment, du retour le plus proche au plus lointain.</p>
-            <p class="np-text">5. Chacun doit retrouver en un clic ce qu'il a emprunté.</p>
-            <p class="np-text">6. Une page avec les règles de prêt, rangée au bon endroit.</p>
-            <p class="np-text">7. Sur l'accueil : un accès direct au matériel et les retours prévus cette semaine.</p>
-            <p class="np-text">8. Hugo doit pouvoir consulter la liste du matériel, sans rien modifier.</p>
+            <p class="np-text">Salut ! J'ai besoin que tu organises le suivi de notre matériel dans Notion. Je veux savoir qui a quoi, depuis quand et jusqu'à quand. Je veux aussi voir d'un coup d'œil les retours de la semaine, et qu'Hugo puisse consulter la liste sans rien modifier. Toutes les précisions sont dans la donnée.</p>
             <p class="np-text">Merci ! — Emma</p>
           </div>
         </div>
 
-        <h2>Le matériel à saisir</h2>
-        <p>Voici l'inventaire actuel. Adapte les dates à la semaine où tu fais l'exercice : au moins un retour doit tomber cette semaine.</p>
+        <p class="mot-cle mot-cle--image"><span class="mot-cle__label">Bon à savoir</span><span>Dans la vraie vie, il existe <b>plusieurs bonnes façons</b> d'organiser ce suivi. Ici, la donnée fixe tous les choix pour que tu puisses comparer ton travail au corrigé, point par point.</span></p>
+
+        <h3>Avant de commencer</h3>
+        <ul>
+          <li>Ton espace d'entraînement n'a pas d'autres membres. Chaque fois qu'il faut choisir une personne, <b>choisis-toi toi-même</b>. Les prénoms de la donnée disent qui ce serait dans la vraie équipe.</li>
+          <li>Les dates de la donnée sont <b>relatives à aujourd'hui</b>. Remplace-les par de vraies dates au moment où tu fais l'exercice.</li>
+          <li>Fais les 8 parties <b>dans l'ordre</b>. Le partage vient en dernier.</li>
+        </ul>
+
+        <h3>1. La base « Matériel »</h3>
+        <dl class="reperes">
+          <div><dt>Où</dt><dd>Une nouvelle page <b>« Matériel »</b>, directement dans « Studio Nova », placée entre « Tâches » et « Ressources » dans la barre latérale.</dd></div>
+          <div><dt>Quoi</dt><dd>Transforme cette page vide en <b>base de données pleine page</b>, comme « Projets » (leçon 4.5).</dd></div>
+        </dl>
+
+        <h3>2. Les propriétés</h3>
+        <p>Crée exactement ces six propriétés, avec ces noms et ces types. Supprime les autres colonnes proposées par Notion.</p>
+        <div class="db-sim__scroll">
+          <table class="db-table">
+            <caption class="sr-only">Propriétés de la base Matériel</caption>
+            <thead><tr><th scope="col">Propriété</th><th scope="col">Type</th><th scope="col">Options</th></tr></thead>
+            <tbody>
+              <tr><td>Nom</td><td>Titre (déjà là)</td><td>—</td></tr>
+              <tr><td>Type</td><td>Sélectionner</td><td>Ordinateur, Photo, Dessin, Son</td></tr>
+              <tr><td>État</td><td>Sélectionner</td><td>Disponible, Prêté, En réparation</td></tr>
+              <tr><td>Emprunté par</td><td>Personne</td><td>—</td></tr>
+              <tr><td>Depuis le</td><td>Date</td><td>—</td></tr>
+              <tr><td>Retour prévu</td><td>Date</td><td>—</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>3. Les cinq objets</h3>
+        <p>Ajoute une entrée par objet. Pour « Emprunté par », choisis-toi toi-même.</p>
         <div class="db-sim__scroll">
           <table class="db-table">
             <caption class="sr-only">Inventaire du matériel de Studio Nova</caption>
-            <thead><tr><th scope="col">Objet</th><th scope="col">Type</th><th scope="col">État</th><th scope="col">Emprunté par (scénario)</th><th scope="col">Depuis le</th><th scope="col">Retour prévu</th></tr></thead>
+            <thead><tr><th scope="col">Nom</th><th scope="col">Type</th><th scope="col">État</th><th scope="col">Emprunté par</th><th scope="col">Depuis le</th><th scope="col">Retour prévu</th></tr></thead>
             <tbody>
-              <tr><td>Ordinateur portable 1</td><td>Ordinateur</td><td>Prêté</td><td>Lucas</td><td>10 nov.</td><td>21 nov.</td></tr>
+              <tr><td>Ordinateur portable 1</td><td>Ordinateur</td><td>Prêté</td><td>Toi (Lucas)</td><td>Il y a 5 jours</td><td>Dans 9 jours</td></tr>
               <tr><td>Ordinateur portable 2</td><td>Ordinateur</td><td>Disponible</td><td>—</td><td>—</td><td>—</td></tr>
-              <tr><td>Appareil photo</td><td>Photo</td><td>Prêté</td><td>Sarah</td><td>12 nov.</td><td>19 nov.</td></tr>
+              <tr><td>Appareil photo</td><td>Photo</td><td>Prêté</td><td>Toi (Sarah)</td><td>Il y a 3 jours</td><td>Dans 2 jours</td></tr>
               <tr><td>Tablette graphique</td><td>Dessin</td><td>En réparation</td><td>—</td><td>—</td><td>—</td></tr>
               <tr><td>Micro</td><td>Son</td><td>Disponible</td><td>—</td><td>—</td><td>—</td></tr>
             </tbody>
           </table>
         </div>
-        <p>Pour les fiches, invente un numéro de série (par exemple « SN-2026-0142 ») et une liste d'accessoires (chargeur, housse, carte mémoire…).</p>
+        <p>Si « Dans 2 jours » tombe la semaine prochaine (par exemple un vendredi), choisis plutôt le dernier jour de cette semaine. L'appareil photo doit revenir <b>cette semaine</b>, l'ordinateur portable 1 <b>la semaine prochaine</b> ou plus tard.</p>
 
-        <h2>Les règles du jeu</h2>
+        <h3>4. La fiche de chaque objet</h3>
+        <p>Ouvre chaque objet. Sous ses propriétés, dans le contenu de la page, écris :</p>
         <ul>
-          <li>Décide toi-même <strong>où</strong> ranger les choses, <strong>quels types</strong> de propriétés utiliser et <strong>quelles vues</strong> créer. Il y a plusieurs bonnes solutions.</li>
-          <li>Ton espace d'entraînement n'a pas d'autres membres : chaque fois qu'il faut choisir une personne, choisis-toi toi-même. Les prénoms du tableau disent qui ce serait dans la vraie équipe.</li>
-          <li>Partage en dernier : la personne invitée reçoit une notification dès l'invitation.</li>
-          <li>Garde l'espace propre : des titres clairs, aucune page en vrac.</li>
+          <li>en gras, « N° de série : » suivi du numéro ;</li>
+          <li>en gras, « Accessoires : », puis une liste à puces des accessoires.</li>
         </ul>
+        <div class="db-sim__scroll">
+          <table class="db-table">
+            <caption class="sr-only">Numéros de série et accessoires</caption>
+            <thead><tr><th scope="col">Objet</th><th scope="col">Numéro de série</th><th scope="col">Accessoires</th></tr></thead>
+            <tbody>
+              <tr><td>Ordinateur portable 1</td><td>SN-2026-0101</td><td>Chargeur, housse</td></tr>
+              <tr><td>Ordinateur portable 2</td><td>SN-2026-0102</td><td>Chargeur, housse</td></tr>
+              <tr><td>Appareil photo</td><td>SN-2026-0142</td><td>Batterie, chargeur, carte mémoire, sangle</td></tr>
+              <tr><td>Tablette graphique</td><td>SN-2026-0178</td><td>Stylet, câble USB</td></tr>
+              <tr><td>Micro</td><td>SN-2026-0190</td><td>Pied, câble USB, bonnette</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>5. Les trois vues</h3>
+        <ol class="zones">
+          <li><span class="zones__nom">« Tout le matériel »</span><span class="zones__ou">Table</span><span class="zones__role">La vue de départ, renommée. Aucun filtre.</span></li>
+          <li><span class="zones__nom">« Prêts en cours »</span><span class="zones__ou">Table</span><span class="zones__role">Filtre « État est Prêté ». Tri « Retour prévu, ancien → nouveau ».</span></li>
+          <li><span class="zones__nom">« Mes emprunts »</span><span class="zones__ou">Liste</span><span class="zones__role">Filtre « Emprunté par » avec ton nom.</span></li>
+        </ol>
+
+        <h3>6. La page des règles de prêt</h3>
+        <dl class="reperes">
+          <div><dt>Où</dt><dd>Une nouvelle page dans « Ressources ».</dd></div>
+          <div><dt>Titre</dt><dd>« Procédure - Prêt du matériel »</dd></div>
+          <div><dt>Contenu</dt><dd>Un titre « Règles : », puis une liste numérotée avec ces quatre règles :</dd></div>
+        </dl>
+        <ol>
+          <li>Avant d'emprunter, mets à jour l'objet dans la base « Matériel » : État, Emprunté par, Depuis le et Retour prévu.</li>
+          <li>Un prêt dure deux semaines au maximum.</li>
+          <li>Rends l'objet complet, avec tous ses accessoires.</li>
+          <li>Un problème ? Passe l'objet en « En réparation » et préviens Emma.</li>
+        </ol>
+
+        <h3>7. Les retours de la semaine sur l'accueil</h3>
+        <p>But : en ouvrant l'accueil, on voit tout de suite le matériel qui doit revenir cette semaine. C'est le même geste que la vue des tâches de la leçon 6.3.</p>
+        <ol class="zones zones--4">
+          <li><span class="zones__nom">Ajoute le lien</span><span class="zones__ou">Sous « Accès rapides »</span><span class="zones__role">Ouvre « Accueil - Studio Nova ». Sous les quatre liens, tape « @Matériel » et choisis la base.</span></li>
+          <li><span class="zones__nom">Ajoute un titre</span><span class="zones__ou">Tout en bas de la page</span><span class="zones__role">Sous la vue des tâches « Cette semaine », ajoute un titre 2 « Retours cette semaine ».</span></li>
+          <li><span class="zones__nom">Insère la vue liée</span><span class="zones__ou">Sous ce titre</span><span class="zones__role">Tape « /linked », choisis « Vue liée de la source de données », puis la base « Matériel ». Garde la disposition Table.</span></li>
+          <li><span class="zones__nom">Ajoute deux filtres</span><span class="zones__ou">Dans la vue liée</span><span class="zones__role">« État » est « Prêté ». Puis « Retour prévu » : « Cette semaine » (Notion l'affiche « Retour prévu : Ce(tte) semaine »).</span></li>
+        </ol>
+        <p class="mot-cle"><span class="mot-cle__label">Résultat attendu</span><span>Une seule ligne apparaît : <b>l'appareil photo</b>. L'ordinateur portable 1 revient plus tard, il n'est donc pas affiché.</span></p>
+
+        <h3>8. Le partage</h3>
+        <dl class="reperes">
+          <div><dt>Quoi</dt><dd>La base « Matériel », et elle seule. Pas toute la page « Studio Nova ».</dd></div>
+          <div><dt>Avec qui</dt><dd>Hugo, en <b>« Lecture seule »</b>.</dd></div>
+          <div><dt>Accès général</dt><dd>Il reste « Uniquement les personnes invitées ».</dd></div>
+        </dl>
+
+        <div class="callout callout--warning">
+          <span class="callout__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M12 6v8"/><path d="M12 18.5v.01"/></svg></span>
+          <p><strong>Attention :</strong> la personne invitée reçoit une notification dès l'invitation.</p>
+          <p>Hugo n'existe pas : invite un collègue d'accord de jouer son rôle, ou une autre adresse e-mail à toi. Sinon, ne fais pas l'invitation et vérifie juste l'accès général.</p>
+        </div>
 
         <details class="hint">
           <summary>Besoin d'un coup de pouce ? Les leçons à revoir</summary>
           <ul>
-            <li>Où ranger, combien de parties : leçon 6.1.</li>
             <li>Créer une base pleine page dans une page vide : leçon 4.5.</li>
-            <li>Choisir les types de propriétés : leçons 4.3 et 4.4.</li>
+            <li>Créer et supprimer des propriétés : leçons 4.3, 4.4 et 4.6.</li>
             <li>Écrire dans la fiche d'un objet : leçon 4.2.</li>
             <li>Ajouter des vues, filtrer et trier : module 5.</li>
-            <li>Une vue liée sur l'accueil : leçon 6.3.</li>
-            <li>Partager au bon niveau : leçons 7.2 et 7.4.</li>
+            <li>Créer une page avec un titre clair : leçons 2.2 et 6.2.</li>
+            <li>Un lien « @ » et une vue liée sur l'accueil : leçons 3.2 et 6.3 (même geste que la vue des tâches).</li>
+            <li>Partager au bon niveau : leçons 7.1, 7.2 et 7.4.</li>
           </ul>
         </details>
 
-        <h2>Avant de regarder le corrigé</h2>
+        <h3>Avant de regarder le corrigé</h3>
         <div class="exercise">
           <p class="exercise__kicker">Grille de vérification · dans Notion</p>
-          <h3>Le brief est-il rempli ?</h3>
+          <h3>As-tu tout fait ?</h3>
           <ul class="exercise__checklist">
-            <li><label><input type="checkbox"><span>Le matériel est rangé <strong>à un seul endroit</strong>, dans une base, et cet endroit est clair dans la barre latérale.</span></label></li>
-            <li><label><input type="checkbox"><span>Chaque information du brief a sa <strong>propriété</strong>, avec un type qui permet de trier et de filtrer (des dates en Date, l'emprunteur en Personne…).</span></label></li>
-            <li><label><input type="checkbox"><span>Les <strong>cinq objets</strong> sont saisis, et chaque fiche contient un numéro de série et des accessoires.</span></label></li>
-            <li><label><input type="checkbox"><span>Une vue montre <strong>seulement le matériel prêté</strong>, du retour le plus proche au plus lointain.</span></label></li>
-            <li><label><input type="checkbox"><span>Une vue montre <strong>ce que j'ai emprunté</strong>.</span></label></li>
-            <li><label><input type="checkbox"><span>Les <strong>règles de prêt</strong> ont leur page, au titre clair, dans la bonne partie.</span></label></li>
-            <li><label><input type="checkbox"><span>L'<strong>accueil</strong> mène au matériel et affiche les retours de la semaine.</span></label></li>
-            <li><label><input type="checkbox"><span>Hugo est (ou serait) invité en <strong>« Lecture seule »</strong> sur le matériel, et rien d'autre n'a été ouvert en plus.</span></label></li>
+            <li><label><input type="checkbox"><span>La base <strong>« Matériel »</strong> est une page pleine page, dans « Studio Nova », entre « Tâches » et « Ressources ».</span></label></li>
+            <li><label><input type="checkbox"><span>Elle a <strong>exactement six propriétés</strong>, avec les noms, les types et les options de la donnée.</span></label></li>
+            <li><label><input type="checkbox"><span>Les <strong>cinq objets</strong> sont saisis. L'appareil photo revient cette semaine, l'ordinateur portable 1 plus tard.</span></label></li>
+            <li><label><input type="checkbox"><span>Chaque fiche contient son <strong>numéro de série</strong> et ses <strong>accessoires</strong>.</span></label></li>
+            <li><label><input type="checkbox"><span>Les vues <strong>« Tout le matériel »</strong>, <strong>« Prêts en cours »</strong> et <strong>« Mes emprunts »</strong> existent, avec leurs filtres et leur tri.</span></label></li>
+            <li><label><input type="checkbox"><span>La page <strong>« Procédure - Prêt du matériel »</strong> est dans « Ressources », avec les quatre règles.</span></label></li>
+            <li><label><input type="checkbox"><span>L'accueil a le lien <strong>« @Matériel »</strong> et, sous le titre <strong>« Retours cette semaine »</strong>, une vue liée qui affiche seulement l'appareil photo.</span></label></li>
+            <li><label><input type="checkbox"><span>La base « Matériel » est partagée en <strong>« Lecture seule »</strong>, et rien d'autre n'a été ouvert en plus.</span></label></li>
           </ul>
           <h4>Le test du nouveau venu</h4>
-          <p class="exercise__result">Depuis l'accueil, chronomètre-toi (ou un collègue) : trouver qui a l'appareil photo et quand il revient. Moins de trente secondes : ton organisation fonctionne.</p>
+          <p class="exercise__result">Depuis l'accueil, chronomètre-toi : trouver qui a l'appareil photo et quand il revient. Moins de trente secondes : ton organisation fonctionne.</p>
         </div>
-        <p>Tout est coché ? Compare maintenant ta solution avec le corrigé.</p>
+        <p>Tout est coché ? Compare maintenant ton espace avec le corrigé.</p>
       </section>
 
       <div class="lesson-done">

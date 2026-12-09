@@ -51,102 +51,100 @@
       <p class="meta" data-lesson-meta><a href="../mon-parcours.html#m8">Cas pratique Studio Nova</a></p>
       <h1>Le corrigé</h1>
 
-      <section class="lesson-page prose">
-        <p>Voici <strong>une</strong> solution, avec la raison de chaque choix. Si la tienne est différente mais répond aux mêmes critères, elle est juste aussi : regarde surtout les explications.</p>
+      <section class="lesson-page prose lecture">
+        <div class="essentiel">
+          <p class="essentiel__label">À retenir</p>
+          <p>Si tu as suivi la donnée, ton espace doit ressembler <strong>exactement</strong> à ce corrigé. Pour chacune des 8 parties, la raison du choix est expliquée.</p>
+        </div>
 
-        <h2>1. Où ranger le matériel ?</h2>
-        <p>Le matériel, ce sont des objets du même genre, décrits par les mêmes informations : c'est une <strong>base de données</strong> (leçon 4.1). On crée sous « Studio Nova » une page « Matériel », transformée en base pleine page comme « Projets » (leçon 4.5). L'espace passe à six parties : c'est encore dans la bonne fourchette (leçon 6.1).</p>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la barre latérale avec « Studio Nova » déplié : Accueil, Projets, Tâches, Matériel, Ressources et Notes & réunions">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>La partie Matériel dans la barre latérale · images/captures/m08-corrige-barre-laterale.png</span>
-          </div>
+        <p class="mot-cle mot-cle--image"><span class="mot-cle__label">Bon à savoir</span><span>Dans une vraie entreprise, d'autres organisations peuvent aussi être justes. Par exemple, ranger « Matériel » dans « Ressources », ou utiliser le type État pour l'état d'un objet. Ce qui compte, ce sont les principes listés tout en bas de la page.</span></p>
+
+        <h3>1. La base « Matériel »</h3>
+        <ul>
+          <li>Le matériel, ce sont des objets du même genre, décrits par les mêmes informations : c'est une <b>base de données</b> (leçon 4.1).</li>
+          <li>Elle a sa propre partie dans « Studio Nova », comme « Projets » et « Tâches ». L'espace passe à six parties : c'est encore la bonne taille (leçon 6.1).</li>
+        </ul>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-barre-laterale.png" alt="La barre latérale : « Studio Nova » contient Accueil - Studio Nova, Projets, Tâches, Matériel, Ressources et Notes & réunions" width="353" height="405" loading="lazy">
+          <figcaption>« Matériel » a sa propre partie, entre « Tâches » et « Ressources ».</figcaption>
         </figure>
-        <p><strong>Autre solution acceptable :</strong> ranger la base dans « Ressources ». L'important est qu'il n'existe qu'un seul endroit pour le matériel.</p>
 
-        <h2>2. Les propriétés</h2>
+        <h3>2. Les propriétés</h3>
         <div class="db-sim__scroll">
           <table class="db-table">
-            <caption class="sr-only">Propriétés de la base Matériel</caption>
-            <thead><tr><th scope="col">Propriété</th><th scope="col">Type</th><th scope="col">Pourquoi</th></tr></thead>
+            <caption class="sr-only">Propriétés de la base Matériel et raison de chaque type</caption>
+            <thead><tr><th scope="col">Propriété</th><th scope="col">Type</th><th scope="col">Pourquoi ce type</th></tr></thead>
             <tbody>
-              <tr><td>Nom</td><td>Titre</td><td>Le nom de l'objet.</td></tr>
-              <tr><td>Type</td><td>Sélectionner</td><td>Un seul type par objet : Ordinateur, Photo, Son, Dessin.</td></tr>
-              <tr><td>État</td><td>Sélectionner</td><td>Disponible, Prêté, En réparation. Le type État conviendrait aussi, mais ce n'est pas un avancement.</td></tr>
+              <tr><td>Nom</td><td>Titre</td><td>Le nom de l'objet. Chaque base en a un.</td></tr>
+              <tr><td>Type</td><td>Sélectionner</td><td>Un seul type par objet, choisi dans une liste : pas de faute de frappe.</td></tr>
+              <tr><td>État</td><td>Sélectionner</td><td>Disponible, Prêté ou En réparation. C'est une situation, pas un avancement de « à faire » à « terminé ».</td></tr>
               <tr><td>Emprunté par</td><td>Personne</td><td>Pour filtrer « mes emprunts » et prévenir la personne.</td></tr>
               <tr><td>Depuis le</td><td>Date</td><td>Une vraie date se trie et s'affiche dans un calendrier.</td></tr>
               <tr><td>Retour prévu</td><td>Date</td><td>Indispensable pour trier les prêts et filtrer « cette semaine ».</td></tr>
             </tbody>
           </table>
         </div>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la base « Matériel » en vue Table avec les cinq objets et leurs propriétés : type, état, emprunté par, depuis le et retour prévu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>La base Matériel remplie · images/captures/m08-corrige-base.png</span>
-          </div>
+
+        <h3>3. Les cinq objets</h3>
+        <p>Les deux objets prêtés ont une personne et deux dates. Les trois autres n'en ont pas : c'est normal, une case vide veut dire « rien à signaler ».</p>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-base.png" alt="La base « Matériel » en vue « Tout le matériel » : les cinq objets avec leur type, leur état, l'emprunteur et les dates des deux objets prêtés" width="1524" height="652" loading="lazy">
+          <figcaption>La base remplie : seuls les deux objets prêtés ont un emprunteur et des dates.</figcaption>
         </figure>
 
-        <h2>3. La fiche de chaque objet</h2>
-        <p>Le numéro de série et les accessoires ne servent ni à trier ni à filtrer : ils vont dans le <strong>contenu de la page</strong> de l'objet, sous ses propriétés (leçon 4.2). Une colonne de plus alourdirait le tableau.</p>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la page « Appareil photo » ouverte : ses propriétés en haut, puis le numéro de série et la liste des accessoires dans le contenu">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>La fiche de l'appareil photo · images/captures/m08-corrige-fiche-objet.png</span>
-          </div>
-        </figure>
-
-        <h2>4. Les vues</h2>
+        <h3>4. La fiche de chaque objet</h3>
         <ul>
-          <li><strong>« Tout le matériel »</strong> (Table) : la vue de départ, renommée.</li>
-          <li><strong>« Prêts en cours »</strong> (Table) : filtre « État est Prêté », tri « Retour prévu, Ancien → Nouveau ». C'est la demande 4 du brief.</li>
-          <li><strong>« Mes emprunts »</strong> (Liste ou Table) : filtre sur « Emprunté par », avec ton nom. C'est la demande 5.</li>
+          <li>Le numéro de série et les accessoires ne servent ni à trier ni à filtrer. Ils vont donc dans le <b>contenu de la page</b>, sous les propriétés (leçon 4.2).</li>
+          <li>Une colonne de plus alourdirait le tableau pour rien.</li>
         </ul>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la vue « Prêts en cours » : seuls les objets prêtés, triés du retour le plus proche au plus lointain, avec le filtre et le tri visibles">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>La vue Prêts en cours · images/captures/m08-corrige-prets-en-cours.png</span>
-          </div>
-        </figure>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la vue « Mes emprunts » filtrée sur « Emprunté par », avec les objets empruntés">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>La vue Mes emprunts · images/captures/m08-corrige-mes-emprunts.png</span>
-          </div>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-fiche-objet.png" alt="La fiche « Ordinateur portable 1 » ouverte sur le côté : ses propriétés en haut, puis le numéro de série SN-2026-0101 et la liste des accessoires (chargeur, housse), encadrés" width="1297" height="831" loading="lazy">
+          <figcaption>La fiche d'un objet : les propriétés en haut, le numéro de série et les accessoires dans le contenu.</figcaption>
         </figure>
 
-        <h2>5. Les règles de prêt</h2>
-        <p>Un texte qui se lit, pas une liste qui se trie : c'est une <strong>page</strong>, rangée dans « Ressources », avec un titre « type + sujet » : « Procédure - Prêt du matériel » (leçon 6.2). Un lien « @Procédure - Prêt du matériel » en haut de la base aide à la trouver.</p>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la page « Procédure - Prêt du matériel » dans Ressources, avec ses règles de prêt">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>La procédure de prêt · images/captures/m08-corrige-procedure.png</span>
-          </div>
+        <h3>5. Les trois vues</h3>
+        <p>Une question, une vue (leçon 5.4).</p>
+        <dl class="reperes">
+          <div><dt>« Tout le matériel »</dt><dd>Pour voir et modifier tout l'inventaire. Une table montre toutes les propriétés.</dd></div>
+          <div><dt>« Prêts en cours »</dt><dd>Répond à « qu'est-ce qui est dehors, et qu'est-ce qui revient en premier ? ». Le filtre cache le reste, le tri met le retour le plus proche en haut. On y voit l'appareil photo, puis l'ordinateur portable 1.</dd></div>
+          <div><dt>« Mes emprunts »</dt><dd>Répond à « qu'est-ce que j'ai emprunté ? ». Une liste suffit : on la lit, on ne la modifie pas.</dd></div>
+        </dl>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-prets-en-cours.png" alt="La vue « Prêts en cours » : l'appareil photo, retour le 11 décembre, puis l'ordinateur portable 1, retour le 14 décembre" width="1563" height="464" loading="lazy">
+          <figcaption>« Prêts en cours » : seuls les objets prêtés, le retour le plus proche en haut.</figcaption>
+        </figure>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-mes-emprunts.png" alt="La vue « Mes emprunts » en liste : l'appareil photo et l'ordinateur portable 1" width="1555" height="564" loading="lazy">
+          <figcaption>« Mes emprunts » : une liste simple de ce que tu as emprunté.</figcaption>
         </figure>
 
-        <h2>6. L'accueil</h2>
-        <p>Dans « Accès rapides », un lien « @Matériel ». En dessous, une <strong>vue liée</strong> de la base « Matériel », nommée « Retours cette semaine », avec deux filtres : « État est Prêté » et « Retour prévu : Ce(tte) semaine » (leçon 6.3). On n'y recopie rien.</p>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : la page d'accueil : le lien vers Matériel dans les accès rapides et la vue liée « Retours cette semaine » avec ses filtres">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>L'accueil avec les retours de la semaine · images/captures/m08-corrige-accueil.png</span>
-          </div>
+        <h3>6. La page des règles de prêt</h3>
+        <ul>
+          <li>Des règles, c'est un texte qui se lit, pas une liste qui se trie : c'est une <b>page</b>, pas une base.</li>
+          <li>Elle sert à toute l'équipe : sa place est dans « Ressources » (leçon 6.1).</li>
+          <li>Son titre suit la recette « type + sujet » (leçon 6.2).</li>
+        </ul>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-procedure.png" alt="La page « Procédure - Prêt du matériel », ajoutée à « Ressources », avec le titre « Règles : » et les quatre règles numérotées" width="1295" height="1219" loading="lazy">
+          <figcaption>La procédure, rangée dans « Ressources ».</figcaption>
         </figure>
 
-        <h2>7. Le partage</h2>
-        <p>Hugo n'a besoin que de consulter : on partage la base « Matériel » avec lui en <strong>« Lecture seule »</strong>, le niveau le plus bas qui suffit (leçon 7.2). Pas besoin de lui ouvrir tout « Studio Nova ». L'accès général reste « Uniquement les personnes invitées ».</p>
-        <figure class="screenshot">
-          <div class="screenshot__placeholder" role="img" aria-label="Emplacement pour une capture d'écran : le menu Partager de la base « Matériel » : une personne invitée en « Lecture seule » et l'accès général « Uniquement les personnes invitées »">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>
-            <strong>Capture d'écran Notion</strong>
-            <span>Le partage de la base Matériel · images/captures/m08-corrige-partage.png</span>
-          </div>
+        <h3>7. Les retours de la semaine sur l'accueil</h3>
+        <dl class="reperes">
+          <div><dt>Le lien « @Matériel »</dt><dd>L'accueil oriente : on y trouve un accès direct à chaque partie de l'espace.</dd></div>
+          <div><dt>La vue liée</dt><dd>On ne recopie rien : la vue liée affiche la base « Matériel » telle qu'elle est (leçon 6.3). Un objet rendu passe à « Disponible » et disparaît tout seul de la vue.</dd></div>
+          <div><dt>Les deux filtres</dt><dd>« Prêté » garde seulement ce qui est dehors ; « Cette semaine » garde seulement ce qui revient bientôt. Ensemble, ils n'affichent que l'appareil photo.</dd></div>
+        </dl>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-accueil.png" alt="La page d'accueil : le lien « Matériel » ajouté sous les accès rapides, et en bas le titre « Retours cette semaine » avec la vue liée filtrée sur « État : Prêté » et « Retour prévu : Ce(tte) semaine », qui n'affiche que l'appareil photo" width="1557" height="1211" loading="lazy">
+          <figcaption>L'accueil : le lien vers « Matériel » et la vue liée « Retours cette semaine ».</figcaption>
+        </figure>
+
+        <h3>8. Le partage</h3>
+        <p>Hugo n'a besoin que de consulter : « Lecture seule » est le niveau le plus bas qui suffit (leçon 7.2). On partage la base seule, pas tout « Studio Nova » (leçon 7.4).</p>
+        <figure class="screenshot illustration">
+          <img src="../images/captures/m08-corrige-partage.png" alt="Le menu Partager de la base « Matériel » : une personne invitée en « Lecture seule » et l'accès général « Uniquement les personnes invitées »" width="563" height="494" loading="lazy">
+          <figcaption>Le partage : une personne en « Lecture seule », accès général « Uniquement les personnes invitées ».</figcaption>
         </figure>
 
         <div class="key-points">
