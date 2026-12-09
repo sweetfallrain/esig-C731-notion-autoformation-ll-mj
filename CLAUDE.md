@@ -377,6 +377,22 @@ corrections, astuces ou encadrés sans accord.
 
 ## Notes de migration
 
+### v15 — ressources de l'accueil et marges sur téléphone (déc. 2026)
+
+- **Tutoriels vidéo** : 4 vidéos choisies et vérifiées par l'utilisatrice
+  (Shubham SHARMA, Lou Attal, BlaBlaCrish en français ; Wesley Anna en
+  anglais). Cartes `.resource-video` avec la miniature chargée depuis
+  `i.ytimg.com/vi/<id>/hqdefault.jpg` (jamais copiée dans le projet), bouton
+  lecture, « YouTube · langue · chaîne » et titre, sans description. Sur
+  téléphone, cartes à faire glisser. **[décision de l'utilisatrice]**
+- **Liens officiels** : sans description ; flèche ↗ dans un rond, titre en
+  couleur souligné, nom du site en bas ; titres courts pour tenir sur une
+  ligne (« Les bases de données », « Les vues des bases »).
+- **Téléphone, accueil** : cartes avec 28 px / 26 px de marge intérieure ;
+  texte hors carte (haut de l'accueil, « Un espace qui se construit avec
+  toi ») aligné sur le texte des cartes ; espace réduit entre ce texte et la
+  carte Studio Nova ; note des vidéos justifiée.
+
 ### v14 — cas pratique du module 8 entièrement guidé (déc. 2026)
 
 - **8.1** : la donnée fixe tous les choix (emplacement de « Matériel », six
@@ -465,7 +481,7 @@ corrections, astuces ou encadrés sans accord.
 - **Accueil** : programme lu en colonnes (1-2-3 / 4-5-6 / 7-8-9), textes des
   modules 3 et 4 réécrits, section « Ressources pour aller plus loin » (centre
   d'aide, Notion Academy `academy.notion.com`, deux pages d'aide officielles,
-  quatre vidéos YouTube en français à vérifier par l'utilisatrice), fiche mémo
+  quatre vidéos YouTube (remplacées en v15)), fiche mémo
   PDF A4 `ressources/fiche-memo-notion.pdf` (aussi en 9.1). « 1 leçon » au
   singulier sur la page Les modules. **[décision de l'utilisatrice]**
 - **Texte** : justifié seulement dans la colonne principale des leçons, sans

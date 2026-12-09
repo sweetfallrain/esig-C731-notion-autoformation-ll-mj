@@ -3287,7 +3287,14 @@ body[data-lesson] .course-panel h1 {
   /* --- Accueil : titres et textes resserrés --- */
   .home .home-hero h1 { font-size: 1.5rem; }
   .home .home-hero__lead { font-size: 0.9rem; }
-  .home .panel { padding: 22px 18px; }
+  .home .panel { padding: 28px 26px; }
+  .home .cta-band { padding: 28px 26px; }
+  .home .home-split { gap: 18px; }
+  .home .home-split > div > p:last-child { margin-bottom: 0; }
+  /* Texte hors carte aligné sur le texte des cartes (26 px) */
+  .home .home-split > div:not(.panel) { padding: 0 26px; }
+  .home .home-hero__copy { padding: 0 26px; }
+  .home .resource-note { text-align: justify; -webkit-hyphens: manual; hyphens: manual; text-wrap: pretty; }
   .home .panel h2,
   .home .home-split h2,
   .home .cta-band h2 { font-size: 1.2rem; line-height: 1.3; }
@@ -3508,4 +3515,136 @@ body[data-lesson] .course-panel h1 {
   .essentiel p:not(.essentiel__label) { font-size: 1rem; }
   .lecture > h3 { font-size: 1.02rem; margin: 30px 0 12px; }
   .reperes dt, .reperes dd { font-size: 0.9rem; }
+}
+
+/* ===================================================================
+   Accueil — tutoriels vidéo : miniature YouTube (chargée depuis
+   i.ytimg.com, jamais copiée dans le projet), bouton lecture, texte
+   =================================================================== */
+.resource-list .resource-link.resource-video {
+  padding: 0;
+  gap: 0;
+  overflow: hidden;
+}
+
+.resource-video__thumb {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: var(--color-surface-2);
+  overflow: hidden;
+}
+
+.resource-video__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.25s ease;
+}
+
+.resource-video:hover .resource-video__thumb img {
+  transform: scale(1.03);
+}
+
+.resource-video__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 48px;
+  height: 34px;
+  margin: -17px 0 0 -24px;
+  border-radius: 10px;
+  background: rgba(51, 40, 31, 0.82);
+}
+
+.resource-video__play::after {
+  content: "";
+  position: absolute;
+  left: 19px;
+  top: 10px;
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent #fdf9f3;
+}
+
+.resource-video__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px 16px;
+}
+
+@media (max-width: 599px) {
+  .resource-video__body { padding: 12px 14px 14px; }
+  /* Vidéos en cartes à faire glisser, comme le programme */
+  .resource-list--videos {
+    display: flex;
+    gap: 12px;
+    margin: 0 -18px;
+    padding: 2px 18px 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-padding: 0 18px;
+    scrollbar-width: none;
+  }
+  .resource-list--videos::-webkit-scrollbar { display: none; }
+  .resource-list--videos > li { flex: 0 0 80%; scroll-snap-align: start; }
+}
+
+.program-hint-inline { display: none; }
+@media (max-width: 599px) { .program-hint-inline { display: inline; } }
+
+/* Accueil — liens officiels : flèche ↗, titre en couleur, nom du site */
+.resource-link--site {
+  position: relative;
+  padding-right: 52px;
+}
+
+.resource-link--site .resource-link__title {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-color: var(--color-accent-soft);
+  text-underline-offset: 3px;
+}
+
+.resource-link--site:hover .resource-link__title {
+  text-decoration-color: currentColor;
+}
+
+.resource-link__site {
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.resource-link__arrow {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--color-surface-2);
+  color: var(--color-accent);
+  font-size: 0.9rem;
+  line-height: 1;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.resource-link--site:hover .resource-link__arrow {
+  background: var(--color-accent);
+  color: var(--color-text-inverse);
+}
+
+@media (max-width: 599px) {
+  /* Liens officiels plus compacts sur téléphone */
+  .resource-list--sites { gap: 8px; }
+  .home .resource-link--site { gap: 2px; padding: 11px 50px 11px 14px; }
+  .resource-link--site .resource-link__site { padding-top: 2px; font-size: 0.72rem; }
+  .resource-link__arrow { top: 50%; margin-top: -14px; }
 }
